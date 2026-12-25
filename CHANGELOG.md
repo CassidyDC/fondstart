@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- ## [Unreleased] -->
 
+## [3.0.1] - 2026-12-25
+
+### Fixed
+
+-   Removed a leftover `ray()` debug call that caused a fatal error in the Block Editor and Site Editor when Ray is not installed.
+
 ## [3.0.0] - 2026-03-21
 
 ### Added
