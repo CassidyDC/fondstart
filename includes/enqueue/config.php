@@ -2,12 +2,12 @@
 /**
  * Configuration functions to set assets properties
  *
- * @package CassidyDC\BlockTheme\Functions
+ * @package CassidyDC\Fondstart\Functions
  * @version 1.0.0
  */
 
 declare(strict_types=1);
-namespace CassidyDC\BlockTheme;
+namespace CassidyDC\Fondstart;
 
 /**
  * Sets theme assets properties
@@ -92,20 +92,20 @@ function get_editor_styles_config(): array {
 function get_block_pattern_categories_config(): array {
 	return [
 		'boxes'    => [
-			'label'       => __( 'Boxes', 'cassidydc-block-theme' ),
-			'description' => __( 'A collection of box patterns.', 'cassidydc-block-theme' ),
+			'label'       => __( 'Boxes', 'fondstart' ),
+			'description' => __( 'A collection of box patterns.', 'fondstart' ),
 		],
 		'heroes'   => [
-			'label'       => __( 'Heroes', 'cassidydc-block-theme' ),
-			'description' => __( 'A collection of header heroes patterns.', 'cassidydc-block-theme' ),
+			'label'       => __( 'Heroes', 'fondstart' ),
+			'description' => __( 'A collection of header heroes patterns.', 'fondstart' ),
 		],
 		'layouts'  => [
-			'label'       => __( 'Layouts', 'cassidydc-block-theme' ),
-			'description' => __( 'A collection of of full page layouts.', 'cassidydc-block-theme' ),
+			'label'       => __( 'Layouts', 'fondstart' ),
+			'description' => __( 'A collection of of full page layouts.', 'fondstart' ),
 		],
 		'sections' => [
-			'label'       => __( 'Sections', 'cassidydc-block-theme' ),
-			'description' => __( 'A collection of page sections.', 'cassidydc-block-theme' ),
+			'label'       => __( 'Sections', 'fondstart' ),
+			'description' => __( 'A collection of page sections.', 'fondstart' ),
 		],
 	];
 }

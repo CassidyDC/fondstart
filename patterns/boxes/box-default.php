@@ -1,12 +1,12 @@
 <?php
 /**
  * Title: Box - Default
- * Slug: cassidydc-block-theme/box-default
+ * Slug: fondstart/box-default
  * Categories: boxes
  * Keywords: boxes, default box, box
  * Viewport Width: 1440
  *
- * @package CassidyDC\BlockTheme\Patterns
+ * @package CassidyDC\Fondstart\Patterns
  * @since 1.0.0
  * @version 1.0.0
  */
