@@ -2,12 +2,12 @@
 /**
  * Modify Admin permissions
  *
- * @package CassidyDC\StarterBlockTheme\Functions
+ * @package CassidyDC\BlockTheme\Functions
  * @version 1.0.0
  */
 
 declare( strict_types = 1 );
-namespace CassidyDC\StarterBlockTheme;
+namespace CassidyDC\BlockTheme;
 
 /**
  * Add SVG to allowed file uploads for specific users.

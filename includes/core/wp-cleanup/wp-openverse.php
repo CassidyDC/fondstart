@@ -2,12 +2,12 @@
 /**
  * Remove unwanted Core WordPress Openverse media
  *
- * @package CassidyDC\StarterBlockTheme\Functions
+ * @package CassidyDC\BlockTheme\Functions
  * @version 1.0.0
  */
 
 declare( strict_types = 1 );
-namespace CassidyDC\StarterBlockTheme;
+namespace CassidyDC\BlockTheme;
 
 /**
  * Remove Openverse

@@ -2,12 +2,12 @@
 /**
  * Remove unwanted Core WordPress directories
  *
- * @package CassidyDC\StarterBlockTheme\Functions
+ * @package CassidyDC\BlockTheme\Functions
  * @version 1.0.0
  */
 
 declare( strict_types = 1 );
-namespace CassidyDC\StarterBlockTheme;
+namespace CassidyDC\BlockTheme;
 
 /**
  * Remove WordPress Block Directory from the editor block inserter.
