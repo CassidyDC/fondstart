@@ -2,12 +2,12 @@
 /**
  * Add theme favicons to site head
  *
- * @package CassidyDC\StarterBlockTheme\Functions
+ * @package CassidyDC\BlockTheme\Functions
  * @version 1.0.0
  */
 
 declare( strict_types = 1 );
-namespace CassidyDC\StarterBlockTheme;
+namespace CassidyDC\BlockTheme;
 
 /**
  * Add favicons to HTML head
