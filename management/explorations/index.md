@@ -4,7 +4,7 @@
 
 | Exploration | Next decision |
 | --- | --- |
-| [Fondstart symbol and wordmark](in-progress/fondstart-logo/fondstart-logo.md) | Does the brief capture how Fondstart should be recognized? |
+| [Fondstart symbol and wordmark](in-progress/fondstart-logo/fondstart-logo.md) | Which symbol and lettering should be refined from board v01? |
 
 ## Ideas
 

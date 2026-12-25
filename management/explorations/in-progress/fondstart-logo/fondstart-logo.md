@@ -1,6 +1,6 @@
 # Fondstart logo brief
 
-**Revision 1 · December 25, 2026 · Awaiting Jacob Cassidy’s approval**
+**Revision 1 · December 25, 2026 · Approved by Jacob Cassidy on December 26, 2026**
 
 ## Purpose
 
@@ -25,11 +25,30 @@ Test each at 16, 24, 32 and 64 px high on white and black. Begin with clear spac
 - Draw original, editable vector shapes for both marks in a local Sketch master owned by the project. Keep construction paths in the master and outline the export copies. No external fonts or artwork.
 - Deliver separate positive and reversed SVGs and transparent PNGs, placement previews and a short usage guide. Keep the marks independent. No combined layout, favicon, theme changes or site branding are included.
 
+## Concepts · December 26, 2026
+
+[Comparison](assets/concepts.png) · [Editable Sketch board v01](assets/fondstart-v01.sketch) · [Placements](assets/board.png) · [Size tests](assets/sizes.png)
+
+| Direction | Symbol | Separate lettering |
+| --- | --- | --- |
+| A · Petal | [Two rounded pieces](assets/petal-symbol.svg) form an F. The small piece sits inside a right-angle gap like a block a developer can add. The long stem balances the wider top. | [Upright sans serif](assets/petal-wordmark.svg) with a single-storey a. The F and t crossbars repeat the symbol’s curved tips. |
+| B · Pennant | [One continuous F](assets/pennant-symbol.svg) has two parallel cuts and a flared foot. The open wedge and forward lean give it a sense of motion. The broad top can also suggest a flag. | [Slanted serif](assets/pennant-wordmark.svg) with a double-storey a. The angled crossbars repeat the cuts. Thin strokes make this the more delicate option. |
+
+The four SVGs are concept files. Both directions use original paths, including a separate editable group for each wordmark with nine letter shapes. The previews show independent uses. No fixed arrangement is proposed.
+
+### Findings
+
+In the size sheet, Petal is above Pennant. Each runs from 16 to 64 px on white and black. Both symbols read at 16 px. Petal’s two pieces remain separate, and Pennant retains its wedge. Both wordmarks read at 24, 32 and 64 px. At 16 px the serifs on Pennant soften and the space between r and t in Petal narrows. Keep 24 px as the proposed minimum for lettering.
+
+The Sketch frames show a 16 px project listing symbol and a 24 px documentation heading. Both fit with the proposed clear space. The Sketch frame screenshots and SVG renders agree on the openings and letter shapes. The closed archive and Conduxary canvas spacing checks passed.
+
+**Recommendation** — Choose Petal for both marks. Its two pieces convey the theme’s modular approach and the upright letters are easier to scan in a compact heading. Jacob can choose the symbol and lettering independently.
+
 ## Decisions and verification
 
 | Decision | Approver | Date | Revision | Outcome |
 | --- | --- | --- | --- | --- |
-| Brief | Jacob Cassidy | — | 1 | Pending |
-| Concept | Jacob Cassidy | — | — | Pending |
+| Brief | Jacob Cassidy | December 26, 2026 | 1 (61794a3) | Approved in chat (“Yes”), no exceptions |
+| Concept | Jacob Cassidy | — | v01 | Pending |
 | Handoff | Jacob Cassidy | — | — | Pending |
 | Final review | Jacob Cassidy | — | — | Pending |
