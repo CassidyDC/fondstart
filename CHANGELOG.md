@@ -1,11 +1,18 @@
-# Changelog for CassidyDC Block Theme
+# Changelog for Fondstart
 
 All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-<!-- ## [Unreleased] -->
+## [Unreleased]
+
+### Changed
+
+-   **Breaking:** Renamed the theme from "CassidyDC Block Theme" to "Fondstart".
+-   **Breaking:** Updated the PHP namespace from `CassidyDC\BlockTheme` to `CassidyDC\Fondstart`.
+-   **Breaking:** Updated the text domain and pattern slugs from `cassidydc-block-theme` to `fondstart`.
+-   **Breaking:** Updated `HANDLE_PREFIX` from `cu` to `fondstart`, which changes the theme's stylesheet and script handles.
 
 ## [3.0.1] - 2026-12-25
 

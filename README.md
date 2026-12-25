@@ -25,14 +25,13 @@ In your _wp-content/themes_ directory, run `git clone git@github.com:CassidyDC/f
 
 ### 2. Replace the theme's placeholder text
 
-The theme's code still uses its previous name, CassidyDC Block Theme. When you rename the theme to start your custom development, do a global **search and replace** in your code editor to replace the following texts _(keep the same formatting of lower/uppercase letters in your replacement text)_:
+When you rename the theme to start your custom development, do a global, case-sensitive **search and replace** in your code editor to replace the following texts, in this order _(keep the same formatting of lower/uppercase letters in your replacement text)_:
 
-| Text to Replace         | Type             | Used In             |
-| ----------------------- | ---------------- | ------------------- |
-| `CassidyDC\BlockTheme`  | Namespace        | All PHP files       |
-| `cassidydc-block-theme` | Slug/Text Domain | Multiple file types |
-| `CassidyDC Block Theme` | Theme Name       | `style.css`         |
-| `cassidydc`             | `HANDLE_PREFIX`  | `functions.php`     |
+| Text to Replace       | Type                             | Used In                            |
+| --------------------- | -------------------------------- | ---------------------------------- |
+| `CassidyDC\Fondstart` | Namespace                        | All PHP files and CSS file headers |
+| `fondstart`           | Slug/Text Domain/`HANDLE_PREFIX` | Multiple file types                |
+| `Fondstart`           | Theme Name                       | `style.css`                        |
 
 ### 3. Install the development packages for the build step
 
