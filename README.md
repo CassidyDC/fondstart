@@ -1,4 +1,4 @@
-# CassidyDC Block Theme
+# Fondstart
 
 | Table of Contents                                                     |
 | --------------------------------------------------------------------- |
@@ -10,22 +10,22 @@
 
 ## Overview
 
-This is a starter Block Theme for WordPress developers to build a custom, enterprise-level theme. To get the most out of it, you'll need in-depth familiarity with [WordPress Block Theme development](https://developer.wordpress.org/themes/).
+Fondstart is a starter Block Theme for WordPress developers to build a custom, enterprise-level theme. To get the most out of it, you'll need in-depth familiarity with [WordPress Block Theme development](https://developer.wordpress.org/themes/).
 
 For those less familiar with Block Theme development, I provide a few guidelines to upgrade your development skills in the [Learning Block Theme Development](#learning-block-theme-development) section below.
 
 ## Quick Start Guide
 
 > [!NOTE]
-> You can run the [DDEV WP Local Setup](https://github.com/CassidyDC/ddev-wp-local-setup) package to setup a local server using this theme and the CassidyDC Toolset. Or manually clone each package with the following steps:
+> You can run the [Devella](https://github.com/CassidyDC/devella) package to set up a local server using this theme and the CassidyDC Toolset. Or manually clone each package with the following steps:
 
-### 1. Clone the CassidyDC Block Theme locally
+### 1. Clone Fondstart locally
 
-In your _wp-content/themes_ directory, run `git clone git@github.com:CassidyDC/cassidydc-block-theme.git`.
+In your _wp-content/themes_ directory, run `git clone git@github.com:CassidyDC/fondstart.git`.
 
 ### 2. Replace the theme's placeholder text
 
-When you rename the theme to start your custom development, do a global **search and replace** in your code editor to replace the following texts _(keep the same formatting of lower/uppercase letters in your replacement text)_:
+The theme's code still uses its previous name, CassidyDC Block Theme. When you rename the theme to start your custom development, do a global **search and replace** in your code editor to replace the following texts _(keep the same formatting of lower/uppercase letters in your replacement text)_:
 
 | Text to Replace         | Type             | Used In             |
 | ----------------------- | ---------------- | ------------------- |
@@ -36,7 +36,7 @@ When you rename the theme to start your custom development, do a global **search
 
 ### 3. Install the development packages for the build step
 
-Copy the correct files in the [CassidyDC Toolset](https://github.com/CassidyDC/cassidydc-toolset) repo to your `wp-content` and `themes/cassidydc-block-theme` directories. Then run `npm install && composer install`
+Copy the correct files in the [CassidyDC Toolset](https://github.com/CassidyDC/cassidydc-toolset-dev-wp) repo to your `wp-content` and `themes/fondstart` directories. Then run `npm install && composer install`
 
 ### 4. Install other VSCode extensions (optional)
 
@@ -108,8 +108,8 @@ If you want to go deeper, there are many free and paid courses, such as [The Joy
 
 ## What's New?
 
-View the [Changelog](https://github.com/CassidyDC/cassidydc-block-theme/blob/main/CHANGELOG.md) to see what's new.
+View the [Changelog](https://github.com/CassidyDC/fondstart/blob/main/CHANGELOG.md) to see what's new.
 
 ## Issues?
 
-If you come across any issues, please feel free to [report them here](https://github.com/CassidyDC/cassidydc-block-theme/issues). You are also welcome to [create a pull request](https://github.com/CassidyDC/cassidydc-block-theme/pulls).
+If you come across any issues, please feel free to [report them here](https://github.com/CassidyDC/fondstart/issues). You are also welcome to [create a pull request](https://github.com/CassidyDC/fondstart/pulls).
