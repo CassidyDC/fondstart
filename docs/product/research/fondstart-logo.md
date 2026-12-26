@@ -1,6 +1,6 @@
 # Fondstart logo research
 
-December 25, 2026 · [Brief](../../../management/explorations/in-progress/fondstart-logo/fondstart-logo.md)
+December 25, 2026 · [Brief](../../../management/explorations/archive/fondstart-logo/fondstart-logo.md)
 
 ## What developers start with
 

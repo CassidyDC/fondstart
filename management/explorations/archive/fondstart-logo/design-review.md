@@ -1,14 +1,16 @@
 # Fondstart · Petal export review
 
-**Passed on December 26, 2026. Final acceptance is pending.**
+**Jacob Cassidy accepted the final review on December 26, 2026. No exceptions.**
 
 Jacob Cassidy approved [handoff r1](assets/handoff/design-handoff.md) at `d3d03ab309bcab9a593814817884eca325e9f283` with no exceptions. The [manifest](assets/handoff/design-manifest.json) records all four Sketch frame IDs and the [checksums](assets/handoff/SHA256SUMS) cover the master, guide, artwork, previews, approval record and manifest.
 
-Manifest SHA-256 is `d63ea3ef7ea2b55a255a66ea1169c04af23123de173e12218034b8e36564548e`.
+Jacob accepted the review at `10bc2ac882bc9cbd132d9390d3d06558bf92b9d2` and requested archiving. The manifest SHA-256 at acceptance was `d63ea3ef7ea2b55a255a66ea1169c04af23123de173e12218034b8e36564548e`.
+
+Archiving updated the guide and handoff links, their checksums and the manifest. The archived manifest SHA-256 is `86e893f087e57dc039ad3fd61b2025f2dc1aa41c0d6e195338fb93e73013537e`. The Sketch master, all eight exports and all preview images are unchanged.
 
 ## Results
 
-The Conduxary offline verifier passed. The standalone artwork, guide and previews are byte-for-byte identical to the approved revision. The handoff notes now record the approval. No dependent product or WordPress template changed.
+The Conduxary offline verifier passed. The standalone artwork and previews are byte-for-byte identical to the approved revision. The guide retains the approved usage rules. The handoff notes now record the approval. No dependent product or WordPress template changed.
 
 On macOS 26.7.3, librsvg 2.63.5 rendered the SVGs and ImageMagick resized the transparent PNGs independently. All 32 renders at 16, 24, 32 and 64 px matched the [approved size sheet](assets/handoff/sizes.png) pixel for pixel. The four larger previews also matched. Both appearances preserve the right-angle opening between the stem and petal, the exact spelling, the letter spacing and the open counters of o, d and a. Keep the wordmark at 24 px or larger so r and t stay distinct.
 

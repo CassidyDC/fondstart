@@ -2,6 +2,10 @@
 
 **Revision 1 · December 25, 2026 · Approved by Jacob Cassidy on December 26, 2026**
 
+## Outcome
+
+**Adopted and archived on December 26, 2026.** Jacob Cassidy chose A · Petal for the separate Fondstart symbol and wordmark. The two parts stay distinct at 16 px, and the lettering echoes the curved tips of the symbol. See the [usage guide](../../../../docs/business/identity/fondstart.md), [verified handoff](assets/handoff/design-handoff.md) and [accepted review](design-review.md).
+
 ## Purpose
 
 Create two independent marks for CassidyDC’s WordPress starter theme. The symbol should identify Fondstart in a small project listing. The wordmark should read **Fondstart** on its own, with one capital F and no space. Both should feel precise and approachable to developers building custom block themes.
@@ -69,4 +73,4 @@ The size comparison shows each symbol at 16, 24, 32 and 64 px on white and black
 | Concept | Jacob Cassidy | December 26, 2026 | v01 | Requested three more variations of Petal |
 | Concept | Jacob Cassidy | December 26, 2026 | v02 (`2e2f98e`) | “Let's go with A” · original Petal symbol and separate wordmark |
 | Handoff | Jacob Cassidy | December 26, 2026 | [r1](assets/handoff/design-handoff.md) at `d3d03ab` | “Approved” in chat, no exceptions |
-| Final review | Jacob Cassidy | — | [r1 export review](design-review.md) | Checks passed, awaiting acceptance |
+| Final review | Jacob Cassidy | December 26, 2026 | [r1 export review](design-review.md) at `10bc2ac` | Accepted in chat (“accept and archive”), no exceptions |

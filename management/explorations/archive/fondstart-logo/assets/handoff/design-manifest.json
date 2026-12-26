@@ -162,7 +162,7 @@
       "path": "docs/business/identity/fondstart.md",
       "base": "project",
       "role": "production",
-      "hash": "8c4d9ba8c649ebb760042af6329488660bc1f240befba891318ec4b605dbc06f",
+      "hash": "ef8c8de0724f7dfc2f801d1d6203a9aaddb436658add3754e3367acd1de30e1b",
       "provenance": {
         "tool": "Markdown",
         "source": "Project brief and approved Petal r1 dimensions",
@@ -258,7 +258,7 @@
       "path": "design-handoff.md",
       "base": "handoff",
       "role": "handoff",
-      "hash": "3b54927dde32439336978e2c41c016cbbbc921b33fa33db002744cac4d804b13",
+      "hash": "474189e73f812b60500d059b2a47840a85d01462274ecba1325813761acbcd64",
       "provenance": {
         "tool": "Markdown",
         "source": "Fondstart r1 handoff at d3d03ab309bcab9a593814817884eca325e9f283 and the approval in chat",

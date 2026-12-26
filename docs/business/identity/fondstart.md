@@ -1,8 +1,8 @@
 # Fondstart · Petal
 
-Jacob Cassidy selected A on December 26, 2026. This guide accompanies the [r1 handoff](../../../management/explorations/in-progress/fondstart-logo/assets/handoff/design-handoff.md) and [editable Sketch master](../../../assets/design/logos/fondstart.sketch).
+Jacob Cassidy selected A on December 26, 2026. This guide accompanies the [r1 handoff](../../../management/explorations/archive/fondstart-logo/assets/handoff/design-handoff.md) and [editable Sketch master](../../../assets/design/logos/fondstart.sketch).
 
-![The standalone symbol and wordmark in black and white](../../../management/explorations/in-progress/fondstart-logo/assets/handoff/petal.png)
+![The standalone symbol and wordmark in black and white](../../../management/explorations/archive/fondstart-logo/assets/handoff/petal.png)
 
 ## Pick a mark
 
@@ -19,7 +19,7 @@ Use solid black (#000000) on white (#FFFFFF) or the reverse. The files have tran
 
 Keep one quarter of the displayed height clear on all four sides, measured from the visible artwork. Center the mark vertically within the available space. Set the height and let the width follow. Move to the symbol if the full name would be too small.
 
-![Documentation headings at 24 px and project listings at 16 px](../../../management/explorations/in-progress/fondstart-logo/assets/handoff/placements.png)
+![Documentation headings at 24 px and project listings at 16 px](../../../management/explorations/archive/fondstart-logo/assets/handoff/placements.png)
 
 Preserve the symbol’s 94 × 100 proportions and the nine-unit gap between its two parts. Keep the wordmark’s 626 × 102 proportions, letter spacing and custom curves. Avoid cropping, stretching, adding outlines, joining the petal to the stem, retyping the name or combining the two marks into one image.
 
