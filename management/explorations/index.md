@@ -4,7 +4,7 @@
 
 | Exploration | Next decision |
 | --- | --- |
-| [Fondstart symbol and wordmark](in-progress/fondstart-logo/fondstart-logo.md) | Which symbol and lettering should be refined from board v01? |
+| [Fondstart symbol and wordmark](in-progress/fondstart-logo/fondstart-logo.md) | Which Petal symbol should be refined from board v02? |
 
 ## Ideas
 

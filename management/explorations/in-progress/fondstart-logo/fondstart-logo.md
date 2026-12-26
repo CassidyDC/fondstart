@@ -44,11 +44,29 @@ The Sketch frames show a 16 px project listing symbol and a 24 px documentation 
 
 **Recommendation** — Choose Petal for both marks. Its two pieces convey the theme’s modular approach and the upright letters are easier to scan in a compact heading. Jacob can choose the symbol and lettering independently.
 
+## Petal variations · December 26, 2026
+
+Jacob requested three more concepts based on A · Petal from [round one](assets/concepts.png) at `c768603`. The [Petal wordmark](assets/petal-wordmark.svg) stays the same across all four symbols so the comparison isolates the change in shape. B still refers to Pennant in the first round.
+
+[Compare A, C, D and E](assets/v02/compare.png) · [Sketch board v02](assets/v02/fondstart-v02.sketch) · [Size tests](assets/v02/sizes.png) · [Placements](assets/v02/board.png)
+
+| Symbol | Construction | Small-size findings |
+| --- | --- | --- |
+| [A · Petal](assets/petal-symbol.svg) | The original right-angle opening frames the lower petal. | The square inside corner reads clearly at 16 px. |
+| [C · Leaf](assets/v02/leaf-symbol.svg) | A curved shoulder wraps around a separate leaf. Its two pointed ends follow the bend in the stem. | The opening stays clear at 16 px in both appearances. |
+| [D · Bud](assets/v02/bud-symbol.svg) | The top arm lifts away from the stem. The lower arm anchors the F. | The separation is clear at 16 px. The detached top also suggests a sprout. |
+| [E · Sweep](assets/v02/sweep-symbol.svg) | A curved diagonal cut runs from the base into the gap between the arms. | The gap remains visible at 16 px. Its taper is easier to see at 24 px and above. |
+
+The size comparison shows each symbol at 16, 24, 32 and 64 px on white and black. The Sketch export shows each at 16 px in the project listing and the shared 24 px wordmark in the heading. The archive and canvas spacing checks passed.
+
+**Recommendation** — C keeps Petal’s proportions and gives the detached shape a clearer leaf silhouette. The choice remains open.
+
 ## Decisions and verification
 
 | Decision | Approver | Date | Revision | Outcome |
 | --- | --- | --- | --- | --- |
 | Brief | Jacob Cassidy | December 26, 2026 | 1 (61794a3) | Approved in chat (“Yes”), no exceptions |
-| Concept | Jacob Cassidy | — | v01 | Pending |
+| Concept | Jacob Cassidy | December 26, 2026 | v01 | Requested three more variations of Petal |
+| Concept | Jacob Cassidy | — | v02 | Pending |
 | Handoff | Jacob Cassidy | — | — | Pending |
 | Final review | Jacob Cassidy | — | — | Pending |
