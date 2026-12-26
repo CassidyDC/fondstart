@@ -1,4 +1,16 @@
-# Fondstart
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/images/logos/fondstart-symbol-reversed.svg">
+    <img src="assets/images/logos/fondstart-symbol-positive.svg" alt="" height="84">
+  </picture>
+</p>
+
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/images/logos/fondstart-wordmark-reversed.svg">
+    <img src="assets/images/logos/fondstart-wordmark-positive.svg" alt="Fondstart" width="244">
+  </picture>
+</h1>
 
 | Table of Contents                                                     |
 | --------------------------------------------------------------------- |
