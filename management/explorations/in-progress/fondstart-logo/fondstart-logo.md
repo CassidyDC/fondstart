@@ -59,7 +59,7 @@ Jacob requested three more concepts based on A · Petal from [round one](assets/
 
 The size comparison shows each symbol at 16, 24, 32 and 64 px on white and black. The Sketch export shows each at 16 px in the project listing and the shared 24 px wordmark in the heading. The archive and canvas spacing checks passed.
 
-**Recommendation** — C keeps Petal’s proportions and gives the detached shape a clearer leaf silhouette. The choice remains open.
+**Recommendation** — C keeps Petal’s proportions and gives the detached shape a clearer leaf silhouette. Jacob selected the original A · Petal on December 26, 2026. Keep the square opening and the original lettering. B, C, D and E remain comparison studies.
 
 ## Decisions and verification
 
@@ -67,6 +67,6 @@ The size comparison shows each symbol at 16, 24, 32 and 64 px on white and black
 | --- | --- | --- | --- | --- |
 | Brief | Jacob Cassidy | December 26, 2026 | 1 (61794a3) | Approved in chat (“Yes”), no exceptions |
 | Concept | Jacob Cassidy | December 26, 2026 | v01 | Requested three more variations of Petal |
-| Concept | Jacob Cassidy | — | v02 | Pending |
-| Handoff | Jacob Cassidy | — | — | Pending |
+| Concept | Jacob Cassidy | December 26, 2026 | v02 (`2e2f98e`) | “Let's go with A” · original Petal symbol and separate wordmark |
+| Handoff | Jacob Cassidy | — | [r1](assets/handoff/design-handoff.md) | Pending |
 | Final review | Jacob Cassidy | — | — | Pending |

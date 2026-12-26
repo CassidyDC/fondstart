@@ -4,7 +4,7 @@
 
 | Exploration | Next decision |
 | --- | --- |
-| [Fondstart symbol and wordmark](in-progress/fondstart-logo/fondstart-logo.md) | Which Petal symbol should be refined from board v02? |
+| [Fondstart symbol and wordmark](in-progress/fondstart-logo/fondstart-logo.md) | Approve the Petal r1 handoff and its minimum sizes? |
 
 ## Ideas
 
