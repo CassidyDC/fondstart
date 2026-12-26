@@ -68,5 +68,5 @@ The size comparison shows each symbol at 16, 24, 32 and 64 px on white and black
 | Brief | Jacob Cassidy | December 26, 2026 | 1 (61794a3) | Approved in chat (“Yes”), no exceptions |
 | Concept | Jacob Cassidy | December 26, 2026 | v01 | Requested three more variations of Petal |
 | Concept | Jacob Cassidy | December 26, 2026 | v02 (`2e2f98e`) | “Let's go with A” · original Petal symbol and separate wordmark |
-| Handoff | Jacob Cassidy | — | [r1](assets/handoff/design-handoff.md) | Pending |
-| Final review | Jacob Cassidy | — | — | Pending |
+| Handoff | Jacob Cassidy | December 26, 2026 | [r1](assets/handoff/design-handoff.md) at `d3d03ab` | “Approved” in chat, no exceptions |
+| Final review | Jacob Cassidy | — | [r1 export review](design-review.md) | Checks passed, awaiting acceptance |

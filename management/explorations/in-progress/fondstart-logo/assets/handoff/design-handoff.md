@@ -1,8 +1,10 @@
 # Fondstart · Petal handoff r1
 
-**Proposed December 26, 2026 · Awaiting Jacob Cassidy’s handoff approval**
+**Approved by Jacob Cassidy on December 26, 2026**
 
-Jacob selected A from [round two](../../fondstart-logo.md) at `2e2f98e`. The original symbol and lettering from `c768603` are unchanged. This standalone identity uses export review. No app integrations, external dependencies or theme changes are included. The manifest is pending.
+Approved revision `d3d03ab309bcab9a593814817884eca325e9f283`. No exceptions.
+
+Jacob selected A from [round two](../../fondstart-logo.md) at `2e2f98e`. The original symbol and lettering from `c768603` are unchanged. This standalone identity uses export review. No app integrations, external dependencies or theme changes are included. [Design manifest](design-manifest.json) · [Checksums](SHA256SUMS)
 
 [Appearance comparison](petal.png) · [Usage guide](../../../../../../docs/business/identity/fondstart.md) · [Local Sketch master](../../../../../../assets/design/logos/fondstart.sketch)
 
@@ -20,7 +22,7 @@ Sketch 2026.4.2 · Document `3AE1F023-BB4E-4E53-96F3-6855E018D7C7`. The Construc
 ## Checks
 
 - [Size tests](sizes.png) show 16, 24, 32 and 64 px from top to bottom. Each pair shows the direct SVG render above the resized PNG. The symbol’s gap remains visible at 16 px. The r and t crowd together at 16 px, so use the lettering from 24 px. The o, d and a stay open at the recommended minimum.
-- [Placements](placements.png) show the 16 px listing symbol and 24 px heading wordmark on both backgrounds. Clear space is one quarter of the height. No exceptions are proposed.
+- [Placements](placements.png) show the 16 px listing symbol and 24 px heading wordmark on both backgrounds. Clear space is one quarter of the height. No exceptions were requested.
 - The SVG paths match the chosen designs. Each export contains a title and filled paths without IDs, text, fonts, scripts or linked resources. Both 2× PNG pairs have transparent openings. Sketch and librsvg rendered the four variants independently. Mean absolute alpha differences were under 0.05% of full scale. The closed Sketch archive passed integrity and canvas label checks.
 
 ## Origin and scope
