@@ -5,9 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [3.1.0] - Unreleased
+## [3.1.0] - 2026-12-28
 
-This release keeps the Fondstart rename in the 3.x series as an exception to semantic versioning. If you are upgrading from 3.0.x, update any custom code that uses the previous names and handles listed below.
+This release keeps the Fondstart rename in the 3.x series as an exception to semantic versioning. If you are upgrading from 3.0.0, update any custom code that uses the previous names and handles listed below.
 
 ### Added
 
@@ -24,17 +24,12 @@ This release keeps the Fondstart rename in the 3.x series as an exception to sem
 
 ### Fixed
 
+-   Removed a leftover `ray()` debug call that caused a fatal error in the Block Editor and Site Editor when Ray is not installed.
 -   Only link to favicon and manifest files that exist in the theme.
 -   Read dependencies and versions from the `.asset.php` file beside each compiled asset, including nested block styles.
 -   Let WordPress load RTL block styles without registering a separate block for each RTL file.
 -   Show the site header and footer text on a black background when the theme has no `primary` color.
 -   Reveal the items in an `animate-list` one after another instead of leaving them hidden.
-
-## [3.0.1] - 2026-12-25
-
-### Fixed
-
--   Removed a leftover `ray()` debug call that caused a fatal error in the Block Editor and Site Editor when Ray is not installed.
 
 ## [3.0.0] - 2026-03-21
 
