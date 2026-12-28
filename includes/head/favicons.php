@@ -2,12 +2,12 @@
 /**
  * Add theme favicons to site head
  *
- * @package CassidyDC\BlockTheme\Functions
+ * @package CassidyDC\Fondstart\Functions
  * @version 1.0.0
  */
 
 declare( strict_types = 1 );
-namespace CassidyDC\BlockTheme;
+namespace CassidyDC\Fondstart;
 
 /**
  * Add favicons to HTML head
@@ -19,23 +19,43 @@ if ( ! function_exists( __NAMESPACE__ . '\\add_favicons_to_head' ) ) :
 	 * @since 1.0.0
 	 */
 	function add_favicons_to_head(): void {
-		// Path to favicon images.
-		$path = get_template_directory_uri() . '/assets/images/favicons/';
+		$directory = 'assets/images/favicons/';
+		$icons     = [
+			'favicon.ico'           => [
+				'rel'   => 'icon',
+				'sizes' => 'any',
+			],
+			'favicon-16x16.png'     => [
+				'rel'   => 'icon',
+				'type'  => 'image/png',
+				'sizes' => '16x16',
+			],
+			'favicon-32x32.png'     => [
+				'rel'   => 'icon',
+				'type'  => 'image/png',
+				'sizes' => '32x32',
+			],
+			'apple-icon.png'        => [ 'rel' => 'apple-touch-icon' ],
+			'manifest.json'         => [ 'rel' => 'manifest' ],
+			'safari-pinned-tab.svg' => [
+				'rel'   => 'mask-icon',
+				'color' => '#c82c32',
+			],
+		];
 
-		// Favicon filenames.
-		$icon_16       = 'favicon-16x16.png';
-		$icon_32       = 'favicon-32x32.png';
-		$icon_apple    = 'apple-icon.png';
-		$icon_ico      = 'favicon.ico';
-		$icon_manifest = 'manifest.json';
-		$icon_safari   = 'safari-pinned-tab.svg';
+		foreach ( $icons as $filename => $attributes ) {
+			$file = $directory . $filename;
+			if ( ! is_file( get_theme_file_path( $file ) ) ) {
+				continue;
+			}
 
-		printf( '<link rel="icon" href="%s" sizes="any">', esc_url( $path . $icon_ico ) );
-		printf( '<link rel="icon" type="image/png" sizes="16x16" href="%s">', esc_url( $path . $icon_16 ) );
-		printf( '<link rel="icon" type="image/png" sizes="32x32" href="%s">', esc_url( $path . $icon_32 ) );
-		printf( '<link rel="apple-touch-icon" href="%s">', esc_url( $path . $icon_apple ) );
-		printf( '<link rel="manifest" href="%s">', esc_url( $path . $icon_manifest ) );
-		printf( '<link rel="mask-icon" href="%s" color="#c82c32">', esc_url( $path . $icon_safari ) );
+			echo '<link';
+			foreach ( $attributes as $name => $value ) {
+				printf( ' %s="%s"', esc_attr( $name ), esc_attr( $value ) );
+			}
+			printf( ' href="%s">', esc_url( get_theme_file_uri( $file ) ) );
+		}
+
 		printf( '<meta name="msapplication-TileColor" content="#c82c32">' );
 		printf( '<meta name="theme-color" content="#ffffff">' );
 	}

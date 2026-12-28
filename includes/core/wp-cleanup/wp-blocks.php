@@ -2,12 +2,12 @@
 /**
  * Remove unwanted Core WordPress blocks
  *
- * @package CassidyDC\BlockTheme\Functions
+ * @package CassidyDC\Fondstart\Functions
  * @version 1.0.0
  */
 
 declare( strict_types = 1 );
-namespace CassidyDC\BlockTheme;
+namespace CassidyDC\Fondstart;
 
 use WP_Block_Type_Registry;
 
@@ -26,8 +26,6 @@ if ( ! function_exists( __NAMESPACE__ . '\\remove_core_blocks' ) ) :
 	 */
 	function remove_core_blocks(): array {
 		$blocks = WP_Block_Type_Registry::get_instance()->get_all_registered();
-
-		ray( $blocks )->label( 'All Registered Blocks' );
 
 		// --- Design ---
 		// unset( $blocks['"core/accordion'] );

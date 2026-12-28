@@ -1,11 +1,12 @@
 /**
  * MAIN: HEADER
  *
- * @package CassidyDC/BlockTheme/Styles
+ * @package CassidyDC\Fondstart\Styles
  * @version 1.0.0
  */
 
 .site-header {
-	background: var(--wp--preset--color--primary);
+	/* Black keeps the white text readable until the theme defines a primary color. */
+	background: var(--wp--preset--color--primary, var(--wp--preset--color--black));
 	color: var(--wp--preset--color--white);
 }
