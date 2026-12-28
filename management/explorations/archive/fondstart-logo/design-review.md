@@ -6,7 +6,7 @@ Jacob Cassidy approved [handoff r1](assets/handoff/design-handoff.md) at `d3d03a
 
 Jacob accepted the review at `10bc2ac882bc9cbd132d9390d3d06558bf92b9d2` and requested archiving. The manifest SHA-256 at acceptance was `d63ea3ef7ea2b55a255a66ea1169c04af23123de173e12218034b8e36564548e`.
 
-Archiving updated the guide and handoff links, their checksums and the manifest. The archived manifest SHA-256 is `86e893f087e57dc039ad3fd61b2025f2dc1aa41c0d6e195338fb93e73013537e`. The Sketch master, all eight exports and all preview images are unchanged.
+Archiving updated the guide and handoff links, their checksums and the manifest. The initial archive manifest SHA-256 was `86e893f087e57dc039ad3fd61b2025f2dc1aa41c0d6e195338fb93e73013537e`. Formatting the approval line as plain text for Markdown lint changed the handoff checksum. The current manifest SHA-256 is `a7b8beef4c465b3f933e8000b58a4a5d9a3bcf03c63262e25602373686305276`. The Sketch master, all eight exports and all preview images are unchanged.
 
 ## Results
 

@@ -1,6 +1,6 @@
 # Fondstart · Petal handoff r1
 
-**Approved by Jacob Cassidy on December 26, 2026**
+Approved by Jacob Cassidy on December 26, 2026.
 
 Approved revision `d3d03ab309bcab9a593814817884eca325e9f283`. No exceptions.
 

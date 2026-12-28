@@ -1,6 +1,6 @@
 # Fondstart logo brief
 
-**Revision 1 · December 25, 2026 · Approved by Jacob Cassidy on December 26, 2026**
+Revision 1 · December 25, 2026 · Approved by Jacob Cassidy on December 26, 2026.
 
 ## Outcome
 
