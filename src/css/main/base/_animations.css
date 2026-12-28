@@ -10,9 +10,20 @@
 	opacity: 1;
 }
 
-:where(.fade-in, .fade-in-follow, .flip-y, .marquee, .slide-in, .zoom-in, .zoom-out) {
+:where(.animate-item, .fade-in, .fade-in-follow, .flip-y, .marquee, .slide-in, .zoom-in, .zoom-out) {
 	animation-duration: calc(var(--transform-duration) * 2);
 	animation-timing-function: ease-in-out;
+}
+
+/* Items in an animated list fade in one after another, unless they have their own animation class. */
+:where(.animate-item) {
+	animation-name: fade-in;
+}
+
+.animated > .animate-item {
+	opacity: 1;
+	animation-delay: calc(var(--animate-i, 0) * var(--transform-duration) / 2);
+	animation-fill-mode: backwards;
 }
 
 .fade-in {
