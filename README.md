@@ -1,11 +1,11 @@
-<p align="center">
+<!-- markdownlint-configure-file { "MD033": { "allowed_elements": ["h1", "picture", "source", "img", "br"] } } -->
+
+<h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/images/logos/fondstart-symbol-reversed.svg">
     <img src="assets/images/logos/fondstart-symbol-positive.svg" alt="" height="84">
   </picture>
-</p>
-
-<h1 align="center">
+  <br><br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/images/logos/fondstart-wordmark-reversed.svg">
     <img src="assets/images/logos/fondstart-wordmark-positive.svg" alt="Fondstart" width="244">
@@ -37,7 +37,7 @@ In your _wp-content/themes_ directory, run `git clone git@github.com:CassidyDC/f
 
 ### 2. Replace the theme's placeholder text
 
-When you rename the theme to start your custom development, do a global, case-sensitive **search and replace** in your code editor to replace the following texts, in this order _(keep the same formatting of lower/uppercase letters in your replacement text)_:
+When adapting Fondstart, use **case-sensitive search and replace** in the theme code, templates and CSS, in the order below. Leave the documentation, generated files and logo assets out of the replacement.
 
 | Text to Replace       | Type                             | Used In                            |
 | --------------------- | -------------------------------- | ---------------------------------- |
@@ -47,7 +47,9 @@ When you rename the theme to start your custom development, do a global, case-se
 
 ### 3. Install the development packages for the build step
 
-Copy the correct files in the [CassidyDC Toolset](https://github.com/CassidyDC/cassidydc-toolset-dev-wp) repo to your `wp-content` and `themes/fondstart` directories. Then run `npm install && composer install`
+Copy the [CassidyDC Toolset](https://github.com/CassidyDC/cassidydc-toolset-dev-wp) files into `wp-content`, including the theme's `package.json` and `webpack.config.js` in `wp-content/themes/fondstart`. These local development files are separate from the theme repository.
+
+In `wp-content`, check that the npm workspace and build scripts, Composer scripts, `phpcs.xml`, `phpstan.neon` and the theme exception in `.gitignore` all point to `themes/fondstart` or your renamed theme directory. Run `npm install`, `composer install` and `npm run build:theme` from `wp-content`.
 
 ### 4. Install other VSCode extensions (optional)
 
