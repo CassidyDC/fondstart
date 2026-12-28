@@ -20,12 +20,15 @@ This release keeps the Fondstart rename in the 3.x series as an exception to sem
 -   **Breaking:** Updated the text domain and pattern slugs from `cassidydc-block-theme` to `fondstart`.
 -   **Breaking:** Updated `HANDLE_PREFIX` from `cu` to `fondstart`, which changes the theme's stylesheet and script handles.
 -   Updated the WordPress theme preview and documented the local Toolset workspace setup.
+-   Updated the tested WordPress version to 7.2.
 
 ### Fixed
 
 -   Only link to favicon and manifest files that exist in the theme.
 -   Read dependencies and versions from the `.asset.php` file beside each compiled asset, including nested block styles.
 -   Let WordPress load RTL block styles without registering a separate block for each RTL file.
+-   Show the site header and footer text on a black background when the theme has no `primary` color.
+-   Reveal the items in an `animate-list` one after another instead of leaving them hidden.
 
 ## [3.0.1] - 2026-12-25
 
